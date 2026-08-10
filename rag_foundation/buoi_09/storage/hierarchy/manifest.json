@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "build_timestamp": "2026-08-10T11:20:23.703705+00:00",
+  "strategy": "hierarchical",
+  "files_read": 9,
+  "total_input_chunks": 318,
+  "total_children": 318,
+  "total_parents": 20,
+  "ambiguous_children_count": 263,
+  "warnings_count": 263,
+  "config_identity": {
+    "PARENT_MAX_CHARS": 6000,
+    "PARENT_CANDIDATES": 10
+  }
+}

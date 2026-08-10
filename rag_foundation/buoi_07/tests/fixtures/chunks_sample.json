@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "sample_doc_01:hierarchical:0001",
+    "strategy": "hierarchical",
+    "source": "sample_doc_01.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Điều 1. Phạm vi điều chỉnh. Thông tư này quy định về cơ cấu lại thời hạn trả nợ và giữ nguyên nhóm nợ nhằm hỗ trợ khách hàng gặp khó khăn."
+  },
+  {
+    "chunk_id": "sample_doc_01:hierarchical:0002",
+    "strategy": "hierarchical",
+    "source": "sample_doc_01.pdf",
+    "page_start": 2,
+    "page_end": 3,
+    "text": "Điều 2. Đối tượng áp dụng. Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và khách hàng vay vốn theo quy định của Ngân hàng Nhà nước."
+  },
+  {
+    "chunk_id": "sample_doc_01:hierarchical:0003",
+    "strategy": "hierarchical",
+    "source": "sample_doc_01.pdf",
+    "page_start": 4,
+    "page_end": 5,
+    "text": "Điều 3. Điều kiện cơ cấu lại thời hạn trả nợ. Dư nợ gốc và lãi được cơ cấu khi đáp ứng đủ các điều kiện quy định tại Thông tư này."
+  },
+  {
+    "chunk_id": "sample_doc_01:semantic:0001",
+    "strategy": "semantic",
+    "source": "sample_doc_01.pdf",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Phân loại nợ và trích lập dự phòng rủi ro được thực hiện theo quy định hiện hành của Ngân hàng Nhà nước Việt Nam."
+  },
+  {
+    "chunk_id": "sample_doc_01:fixed-size:0001",
+    "strategy": "fixed-size",
+    "source": "sample_doc_01.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Thông tư số 02/2023/TT-NHNN ngày 23 tháng 04 năm 2023 của Ngân hàng Nhà nước Việt Nam về cơ cấu lại thời hạn trả nợ."
+  }
+]

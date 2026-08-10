@@ -1,0 +1,68 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "Điều 8 quy định những nhu cầu vốn nào không được cho vay?",
+    "question_type": "exact",
+    "relevant_child_ids": [
+      "TT_39_2016_NHNN:hierarchical:0014"
+    ],
+    "relevant_parent_ids": [
+      "a0b4bf3931625efd"
+    ],
+    "needs_human_review": true,
+    "notes": "Câu hỏi trích dẫn trực tiếp Điều 8 về nhu cầu vốn không được cho vay theo quy định ngân hàng."
+  },
+  {
+    "question_id": "Q02",
+    "question": "Khách hàng cần đáp ứng những yêu cầu gì để được tổ chức tín dụng xem xét cho vay?",
+    "question_type": "paraphrase",
+    "relevant_child_ids": [
+      "TT_39_2016_NHNN:hierarchical:0012",
+      "TT_39_2016_NHNN:hierarchical:0013"
+    ],
+    "relevant_parent_ids": [
+      "494f7ec9c4f02261"
+    ],
+    "needs_human_review": true,
+    "notes": "Diễn đạt lại điều kiện vay vốn của khách hàng theo Điều 7 Thông tư 39."
+  },
+  {
+    "question_id": "Q03",
+    "question": "Điều kiện vay vốn và những nhu cầu vốn không được cho vay được quy định như thế nào?",
+    "question_type": "multi_aspect",
+    "relevant_child_ids": [
+      "TT_39_2016_NHNN:hierarchical:0012",
+      "TT_39_2016_NHNN:hierarchical:0014"
+    ],
+    "relevant_parent_ids": [
+      "494f7ec9c4f02261",
+      "a0b4bf3931625efd"
+    ],
+    "needs_human_review": true,
+    "notes": "Câu hỏi đa khía cạnh kết hợp điều kiện vay vốn (Điều 7) và nhu cầu không được vay (Điều 8)."
+  },
+  {
+    "question_id": "Q04",
+    "question": "Quy định về cơ cấu lại thời hạn trả nợ gồm điều kiện, thời gian và trách nhiệm nào?",
+    "question_type": "hierarchy_context",
+    "relevant_child_ids": [
+      "TT_02_2023_NHNN:hierarchical:0005",
+      "TT_02_2023_NHNN:hierarchical:0024"
+    ],
+    "relevant_parent_ids": [
+      "494f7ec9c4f02261",
+      "a0b4bf3931625efd"
+    ],
+    "needs_human_review": true,
+    "notes": "Câu hỏi ngữ cảnh rộng đòi hỏi gom cụm theo Điều luật (Điều 4 và Điều 7 Thông tư 02)."
+  },
+  {
+    "question_id": "Q05",
+    "question": "Lãi suất tiết kiệm cao nhất trên thị trường hôm nay là bao nhiêu?",
+    "question_type": "out_of_scope",
+    "relevant_child_ids": [],
+    "relevant_parent_ids": [],
+    "needs_human_review": true,
+    "notes": "Câu hỏi ngoài phạm vi tài liệu pháp lý ngân hàng trong corpus."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "query_id": "Q01",
+    "question": "Điều 7 quy định như thế nào về cơ cấu lại thời hạn trả nợ?",
+    "relevant_chunk_ids": ["CHK_ADV_001", "CHK_ADV_002"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q02",
+    "question": "Điều kiện để khách hàng được cơ cấu lại thời hạn trả nợ là gì?",
+    "relevant_chunk_ids": ["CHK_ADV_002"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q03",
+    "question": "Khách hàng gặp khó khăn tài chính tạm thời được gia hạn tiến độ thanh toán ra sao?",
+    "relevant_chunk_ids": ["CHK_ADV_003", "CHK_ADV_004"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q04",
+    "question": "Phương án hỗ trợ bên vay nợ chưa đủ nguồn tài chính chi trả bao gồm những gì?",
+    "relevant_chunk_ids": ["CHK_ADV_004"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q05",
+    "question": "Quy định về phân loại nợ và trích lập dự phòng rủi ro tại Điều 12?",
+    "relevant_chunk_ids": ["CHK_ADV_005", "CHK_ADV_006"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q06",
+    "question": "Tỷ lệ trích lập dự phòng rủi ro được tính dựa trên cơ sở nào?",
+    "relevant_chunk_ids": ["CHK_ADV_006"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q07",
+    "question": "Lãi suất cho vay và phí dịch vụ cấp tín dụng được quy định tại điều mấy?",
+    "relevant_chunk_ids": ["CHK_ADV_007"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q08",
+    "question": "Ngân hàng nào có lãi suất tiết kiệm cao nhất hôm nay?",
+    "relevant_chunk_ids": [],
+    "scope": "out_of_scope",
+    "needs_human_review": true
+  }
+]
